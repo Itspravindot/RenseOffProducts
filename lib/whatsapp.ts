@@ -30,8 +30,3 @@ export function orderMessage({
 export function generalOrderMessage(): string {
   return "Hello Renseoff! I would like to know more about your products and place an order. Please share the available range and details. Thank you!";
 }
-
-/** Pre-filled message for wholesale, restaurant and other bulk enquiries. */
-export function bulkOrderMessage(): string {
-  return "Hello Renseoff! I would like to enquire about a bulk order, including 50L cans. Please share availability and ordering details. Thank you!";
-}

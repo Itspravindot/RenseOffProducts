@@ -1,5 +1,4 @@
 import { BackdropController } from "@/components/BackdropController";
-import { BulkOrders } from "@/components/BulkOrders";
 import { Collection } from "@/components/Collection";
 import { Faq } from "@/components/Faq";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
@@ -30,7 +29,6 @@ export default function HomePage() {
         <Collection />
         <WhatSetsUsApart />
         <HowToOrder />
-        <BulkOrders />
         <Reviews />
         <Faq />
       </main>

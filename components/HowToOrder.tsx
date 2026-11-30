@@ -5,7 +5,7 @@ import { ArrowUpRight, Compass, Sparkles } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { gsap, useIsomorphicLayoutEffect, useReducedMotion } from "@/lib/motion";
 import { brandInfo } from "@/lib/site";
-import { bulkOrderMessage, generalOrderMessage, whatsappUrl } from "@/lib/whatsapp";
+import { generalOrderMessage, whatsappUrl } from "@/lib/whatsapp";
 
 const steps = [
   {
@@ -31,7 +31,9 @@ const steps = [
 export function HowToOrder() {
   const root = useRef<HTMLElement>(null);
   const reducedMotion = useReducedMotion();
-  const bulkHref = whatsappUrl(bulkOrderMessage());
+  const bulkHref = whatsappUrl(
+    "Hello Renseoff! I would like to enquire about a bulk order.",
+  );
 
   useIsomorphicLayoutEffect(() => {
     if (reducedMotion || !root.current) return;

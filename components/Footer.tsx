@@ -60,14 +60,6 @@ export function Footer() {
                   </a>
                 </li>
               ))}
-              <li>
-                <a
-                  href="#bulk-orders"
-                  className="text-sm text-ivory/75 transition-colors duration-300 hover:text-ivory"
-                >
-                  Bulk Orders
-                </a>
-              </li>
             </ul>
           </div>
 
