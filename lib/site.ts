@@ -38,11 +38,25 @@ export const brandInfo = {
     name: "Mohmmad Ali",
     role: "Founder & CEO",
   },
-  bulkNote: "",
+  bulkNote: "Looking for bulk orders or 50L cans?",
   madeBy: {
     eyebrow: "Made by Renseoff",
     title: "From formulation to finished product.",
     body: "We manufacture our own cleaning products with a focus on consistent formulations, quality checks and careful packaging.",
+  },
+  bulk: {
+    eyebrow: "Bulk & B2B Orders",
+    titleStart: "Bulk Orders for",
+    titleAccent: "Businesses.",
+    body: "Wholesalers, restaurants and businesses can order in bulk — including 50L cans for larger requirements.",
+    sizeEyebrow: "Bulk Size",
+    size: "50L",
+    sizeDetail: "Available for bulk requirements.",
+    processHeading: "Tell us what you need",
+    processBody:
+      "Share the products and quantities you are looking for on WhatsApp.",
+    points: ["Bulk orders", "50L cans", "Pan India delivery"],
+    cta: "Enquire About Bulk Orders",
   },
 } as const;
 
